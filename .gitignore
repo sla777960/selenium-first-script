@@ -55,3 +55,6 @@ Thumbs.db
 
 # Debug files
 *.stackdump
+
+# GitHub java upgrade
+.github/java-upgrade
